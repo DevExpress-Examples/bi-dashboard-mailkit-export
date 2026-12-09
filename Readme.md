@@ -13,7 +13,7 @@ The project code that sends a dashboard as a PDF attachment includes the followi
 
 - Create a [DashboardExporter](https://docs.devexpress.com/Dashboard/DevExpress.DashboardCommon.DashboardExporter) instance and call the [DashboardExporter.ExportToPdf](https://docs.devexpress.com/Dashboard/DevExpress.DashboardCommon.DashboardExporter.ExportToPdf(Dashboard--Stream--Nullable-Size---DashboardState--DashboardPdfExportOptions)) method to export a dashboard to a PDF document.
 - Attach the PDF document to the [MimeMessage](http://www.mimekit.net/docs/html/T_MimeKit_MimeMessage.htm) object.
-- Create the [SmtpClient](http://www.mimekit.net/docs/html/T_MailKit_Net_Smtp_SmtpClient.htm) instance and call its [SendAsync](http://www.mimekit.net/docs/html/M_MailKit_MailTransport_SendAsync_3.htm) method.
+- Create the [SmtpClient](http://www.mimekit.net/docs/html/T_MailKit_Net_Smtp_SmtpClient.htm) instance and call its [SendAsync](https://mimekit.net/docs/html/Overload_MailKit_Net_Smtp_SmtpClient_SendAsync.htm) method.
 
 ## Files to Review
 
